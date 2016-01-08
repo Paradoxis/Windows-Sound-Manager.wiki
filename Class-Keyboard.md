@@ -1,6 +1,6 @@
 # Windows Sound Manager
 
-## Class Keyboard
+## Class description
 Singleton class used to send virtual keystrokes to the OS
 
 ## Methods
