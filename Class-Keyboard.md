@@ -1,4 +1,4 @@
-# Windows Sound Manager documentation
+# Windows Sound Manager
 
 ## Class Keyboard
 Singleton class used to send virtual keystrokes to the OS
