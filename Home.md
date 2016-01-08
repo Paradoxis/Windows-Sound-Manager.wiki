@@ -1,4 +1,4 @@
-# Windows-Sound-Manager documentation
+# Windows-Sound-Manager
 
 ## Table of contents
 * [Installation](#installation)
